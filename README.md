@@ -1,4 +1,4 @@
-<p><img src="./assets/banner.svg" alt="Faiq Syahmi. By day, I build for local councils. By night, I build apps of my own." width="640"></p>
+<p><img src="./assets/banner.svg" alt="Faiq Syahmi. By day, I build for local councils. By night, I build apps of my own." width="100%"></p>
 
 ## About Me
 
